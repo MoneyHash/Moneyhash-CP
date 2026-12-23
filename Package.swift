@@ -19,7 +19,7 @@ let package = Package(
         // so both packages are always pinned to the same version.
         .package(
             url: "https://github.com/MoneyHash/Moneyhash-Shared-CP",
-            exact: "4.2.6"
+            exact: "4.2.7"
         )
     ],
     targets: [
@@ -34,8 +34,8 @@ let package = Package(
         // `MoneyHash-cocoapods.xcframework.zip` asset of the mobile-one release.
         .binaryTarget(
             name: "MoneyHash",
-            url: "https://github.com/MoneyHash/Moneyhash-CP/releases/download/4.2.6/MoneyHash.xcframework.zip",
-            checksum: "a0e68b7b89a6de50b369f91405801df7d1923b3a0907bfa0eccbe8a49a0b985a"
+            url: "https://github.com/MoneyHash/Moneyhash-CP/releases/download/4.2.7/MoneyHash.xcframework.zip",
+            checksum: "3c0eb4414edd8775b172c0cd08b82978a1177a195d18c9348b8a35ba77d2a5a7"
         )
     ]
 )
